@@ -1,0 +1,39 @@
+Total OSM buildings: 38
+#01 ID:1051287288 at (9.619701, 41.837075) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:18
+#02 ID:1051287286 at (9.619366, 41.837119) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:10
+#03 ID:1051287294 at (9.615937, 41.837609) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:33
+#04 ID:1051287257 at (9.621124, 41.838154) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#05 ID:1051287259 at (9.620547, 41.838166) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#06 ID:1051287258 at (9.620812, 41.838166) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#07 ID:1051287284 at (9.618566, 41.838398) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#08 ID:1051287285 at (9.618161, 41.838451) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:13
+#09 ID:405068669 at (9.619663, 41.839261) - name:'Yuunivarsiitii Dirree Dawaa / Jaamacadda Diridhaba / ድሬዳዋ ዩኒቨርሲቲ' bldg:'' amenity:'university' leisure:'' poly_pts:67
+#10 ID:1051287272 at (9.618840, 41.839373) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#11 ID:1051287269 at (9.622505, 41.839684) - name:'Block 30' bldg:'yes' amenity:'' leisure:'' poly_pts:13
+#12 ID:1051287270 at (9.622517, 41.840178) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:13
+#13 ID:1051287266 at (9.620416, 41.840197) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#14 ID:1051287262 at (9.620138, 41.840226) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#15 ID:1051287267 at (9.620423, 41.840456) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#16 ID:1051287271 at (9.622530, 41.840706) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:13
+#17 ID:1051287263 at (9.620155, 41.840933) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:5
+#18 ID:1051287280 at (9.617132, 41.840976) - name:'' bldg:'' amenity:'' leisure:'pitch' poly_pts:5
+#19 ID:1051287281 at (9.617163, 41.841153) - name:'' bldg:'' amenity:'' leisure:'pitch' poly_pts:5
+#20 ID:1051287279 at (9.616628, 41.841248) - name:'' bldg:'' amenity:'' leisure:'pitch' poly_pts:5
+#21 ID:1051287277 at (9.616903, 41.841399) - name:'' bldg:'grandstand' amenity:'' leisure:'' poly_pts:5
+#22 ID:1051287268 at (9.621855, 41.841639) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:18
+#23 ID:1051287275 at (9.618359, 41.841648) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:21
+#24 ID:377772057 at (9.621424, 41.841686) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#25 ID:377772060 at (9.621119, 41.841694) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#26 ID:377772063 at (9.620824, 41.841707) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#27 ID:1051287276 at (9.617799, 41.841754) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:21
+#28 ID:1051287278 at (9.616935, 41.841843) - name:'' bldg:'' amenity:'' leisure:'pitch' poly_pts:9
+#29 ID:377772062 at (9.621277, 41.842163) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#30 ID:377772066 at (9.620685, 41.842177) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#31 ID:377772058 at (9.621434, 41.842581) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#32 ID:377772059 at (9.620535, 41.842603) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#33 ID:377772056 at (9.621138, 41.842660) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#34 ID:377772064 at (9.620842, 41.842678) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#35 ID:377772054 at (9.621300, 41.843128) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#36 ID:377772065 at (9.620699, 41.843149) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#37 ID:377772055 at (9.621153, 41.843628) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
+#38 ID:377772061 at (9.620852, 41.843636) - name:'' bldg:'yes' amenity:'' leisure:'' poly_pts:9
